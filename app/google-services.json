@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "780102829655",
+    "project_id": "aibotchat-cf9bf",
+    "storage_bucket": "aibotchat-cf9bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:780102829655:android:3d58db2fa6ae018a584512",
+        "android_client_info": {
+          "package_name": "com.throughbit.aibotchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3XQkXQ17dp_MTYU2yoS5jPyHzwg9XR5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
